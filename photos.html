@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photos — Entrepierres au cœur</title>
+<meta name="description" content="Galerie photographique d'Entrepierres et de ses hameaux :  Mézien, la Montagne de Gâche, le Crépon, la vallée du Jabron, reliefs et vues aériennes.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 34 L14 14 L20 24 L26 8 L36 34 Z" fill="#8e7cc3"/><circle cx="31" cy="10" r="4" fill="#d9a441"/><path d="M4 34 H36" stroke="#2e2a25" stroke-width="2"/></svg>
+      </span>
+      <span class="brand-text">Entrepierres <em>au cœur</em></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    <nav class="site-nav">
+      <a href="index.html">Accueil</a>
+      <a href="archives.html">Archives</a>
+      <a href="photos.html" class="active">Photos</a>
+      <a href="architecture.html">Architecture &amp; paysages</a>
+      <a href="index.html#contribuer" class="btn-outline">Contribuer</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero page-hero-archives">
+    <div class="wrap">
+      <p class="kicker">Galerie photographique</p>
+      <h1>Photos d'Entrepierres</h1>
+      <p class="lead">
+        Le village et ses hameaux en images : Vieil Entrepierres, Mézien, la Montagne de Gâche, le Crépon,
+        la vallée du Jabron, les reliefs… Cliquez sur une photo pour l'agrandir,
+        naviguez avec les flèches ← →.
+      </p>
+    </div>
+  </section>
+
+  <!-- NAVIGATION ALBUMS -->
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="filters album-nav" id="album-nav" role="group" aria-label="Albums">
+        <!-- généré par js/photos.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIES -->
+  <section class="section-tight">
+    <div class="wrap" id="albums">
+      <!-- généré par js/photos.js -->
+    </div>
+  </section>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog">
+  <button class="lb-close" id="lb-close" aria-label="Fermer">✕</button>
+  <button class="lb-prev" id="lb-prev" aria-label="Photo précédente">‹</button>
+  <figure class="lb-figure">
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-caption"></figcaption>
+  </figure>
+  <button class="lb-next" id="lb-next" aria-label="Photo suivante">›</button>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Entrepierres au cœur</strong> — archive et valorisation du patrimoine d'Entrepierres (04).</p>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="archives.html">Archives</a>
+      <a href="photos.html">Photos</a>
+      <a href="architecture.html">Architecture &amp; paysages</a>
+    </nav>
+    <p class="fineprint">Photos de la collection « Photos Entrepierres » — toutes photos appartiennent à leurs auteurs.</p>
+  </div>
+</footer>
+
+<script src="js/photos-data.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

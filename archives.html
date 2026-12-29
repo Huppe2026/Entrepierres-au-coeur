@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archives — Entrepierres au cœur</title>
+<meta name="description" content="Archives d'Entrepierres : vieilles photos, bulletins communaux, procès-verbaux du conseil municipal et coupures de presse.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 34 L14 14 L20 24 L26 8 L36 34 Z" fill="#8e7cc3"/><circle cx="31" cy="10" r="4" fill="#d9a441"/><path d="M4 34 H36" stroke="#2e2a25" stroke-width="2"/></svg>
+      </span>
+      <span class="brand-text">Entrepierres <em>au cœur</em></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    <nav class="site-nav">
+      <a href="index.html">Accueil</a>
+      <a href="archives.html" class="active">Archives</a>
+      <a href="photos.html">Photos</a>
+      <a href="architecture.html">Architecture &amp; paysages</a>
+      <a href="index.html#contribuer" class="btn-outline">Contribuer</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero page-hero-archives">
+    <div class="wrap">
+      <p class="kicker">Fonds documentaires</p>
+      <h1>Documents d'archive</h1>
+      <p class="lead">
+        La mémoire du village : photos anciennes, bulletins communaux, délibérations
+        du conseil et presse. Les documents sont classés par nature et par période.
+      </p>
+    </div>
+  </section>
+
+  <!-- FILTRES -->
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filtrer par nature de document">
+          <button class="chip active" data-filter="all">Tout</button>
+          <button class="chip" data-filter="photo">📷 Vieilles photos</button>
+          <button class="chip" data-filter="bulletin">📰 Bulletins communaux</button>
+          <button class="chip" data-filter="pv">📜 Procès-verbaux</button>
+          <button class="chip" data-filter="presse">🗞️ Coupures de presse</button>
+        </div>
+        <input type="search" id="search" class="search" placeholder="Rechercher (ex. 2022, pont, école…)" aria-label="Rechercher dans les archives">
+      </div>
+      <p class="results-count" id="results-count"></p>
+    </div>
+  </section>
+
+  <!-- CATALOGUE -->
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="archive-grid" id="archive-grid">
+        <!-- Peuplé par js/data.js + js/main.js -->
+      </div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p>Aucun document ne correspond à votre recherche.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPEL A CONTRIBUTION -->
+  <section class="section">
+    <div class="wrap narrow callout">
+      <h2>Vous avez un document ?</h2>
+      <p>
+        Les archives se construisent aussi avec les albums de famille et les cartons du grenier.
+        Photos, bulletins anciens, coupures de presse ou récits d'habitants :
+        écrivez à <a href="mailto:huppelaurene@proton.me">huppelaurene@proton.me</a>
+         — chaque pièce datée ou datable est la bienvenue.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Entrepierres au cœur</strong> — archive et valorisation du patrimoine d'Entrepierres (04).</p>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="archives.html">Archives</a>
+      <a href="photos.html">Photos</a>
+      <a href="architecture.html">Architecture &amp; paysages</a>
+    </nav>
+    <p class="fineprint">Les documents cités appartiennent à leurs ayants droit.</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
