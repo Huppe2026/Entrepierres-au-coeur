@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huppe2026.github.io/Entrepierres-au-coeur/sitemap.xml
