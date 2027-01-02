@@ -124,6 +124,14 @@
     render();
   }
 
+  /* ---------- Menu mobile : ouvrir/fermer ---------- */
+  const navToggle = document.querySelector(".nav-toggle");
+  if (navToggle) {
+    navToggle.addEventListener("click", function () {
+      document.body.classList.toggle("nav-open");
+    });
+  }
+
   /* ---------- Menu mobile : fermer au clic sur un lien ---------- */
   document.querySelectorAll(".site-nav a").forEach(function (link) {
     link.addEventListener("click", function () {

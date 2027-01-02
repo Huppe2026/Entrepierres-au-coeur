@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Entrepierres au cœur — Accueil</title>
 <meta name="description" content="Entrepierres au cœur : archive de la vie communale (photos, bulletins, PV, presse) et exploration de l'architecture et des paysages du village entre pierres.">
 <link rel="canonical" href="https://huppe2026.github.io/Entrepierres-au-coeur/">
@@ -29,7 +31,7 @@
       </span>
       <span class="brand-text">Entrepierres <em>au cœur</em></span>
     </a>
-    <button class="nav-toggle" aria-label="Ouvrir le menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
     <nav class="site-nav">
       <a href="index.html" class="active">Accueil</a>
       <a href="archives.html">Archives</a>
